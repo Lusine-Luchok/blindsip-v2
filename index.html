@@ -69,6 +69,9 @@ body{background:#000;color:#fff;overflow-x:hidden;}
   transform:scale(1.07);
   background:#ff7f1f;
 }
+  .btn:active{
+  transform:scale(0.95);
+}
 
 /* SECTION */
 .section{
@@ -326,8 +329,8 @@ button{
 
 <!-- ABOUT -->
 <section class="section fade logo-section">
-  <img src="logo.png">
-
+<img src="https://raw.githubusercontent.com/Lusine-Luchok/coffee-landing-page/main/logo.png">
+  
   <h2>About BlindSip</h2>
 
  <div class="cards">
@@ -391,8 +394,8 @@ button{
     <input name="name" placeholder="Coffee Shop Name" required>
     <input name="email" type="email" placeholder="Email" required>
     <textarea name="message" placeholder="Tell us about your shop"></textarea>
-<button type="submit">Apply</button>  </form>
-
+<button type="submit" class="btn">Apply</button>
+    
   <p id="success-message" style="display:none;color:#ff6b00;margin-top:10px;">
     ✅ Your request has been sent! Check your email 📩
   </p>
